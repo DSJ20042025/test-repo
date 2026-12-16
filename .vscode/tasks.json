@@ -24,6 +24,14 @@
 			"isBackground": false,
 			"problemMatcher": [],
 			"group": "build"
+		},
+		{
+			"label": "Sync and push Spoon-Knife commit",
+			"type": "shell",
+			"command": "git -C Spoon-Knife fetch origin; git -C Spoon-Knife rebase origin/main; git -C Spoon-Knife push",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
 		}
 	]
 }
