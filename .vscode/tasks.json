@@ -32,6 +32,14 @@
 			"isBackground": false,
 			"problemMatcher": [],
 			"group": "build"
+		},
+		{
+			"label": "Resolve rebase and push game",
+			"type": "shell",
+			"command": "git -C Spoon-Knife add index.html; git -C Spoon-Knife diff --cached --check; git -C Spoon-Knife rebase --continue; git -C Spoon-Knife push origin main",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
 		}
 	]
 }
